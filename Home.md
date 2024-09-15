@@ -2,6 +2,7 @@ List of intended functionality
 * Game manager that controls multiple scene managers 
 * Game objects that are controlled by a scene manager, that can have multiple components and child gameobjects
 * maths classes
+* scene object 
 
 core inheritance classes: 
 * object 
